@@ -46,6 +46,8 @@ ShangAI 翻译插件是一款面向 SDL Trados Studio 2021 的 AI 辅助翻译�
 | 联系邮箱 | 843522334@qq.com 、tmxhub@gmail.com |
 | 作者个人网站 | [https://shang.xx.kg/](https://shang.xx.kg/) |
 | 官方微信公众号 | **语料库翻译** |
+| 下载地址 | [Sdl.Community.ShangAI.sdlplugin
+链接: https://pan.baidu.com/s/1FCe7FBn9ust4R5BkGSCGxA?pwd=kris 提取码: kris ](https://pan.baidu.com/s/1FCe7FBn9ust4R5BkGSCGxA?pwd=kris) |
 
 购买咨询、授权规则确认、功能范围确认、适配环境确认及相关售后沟通，均应优先通过上述邮箱联系作者。产品动态与相关翻译技术内容可通过作者个人网站及官方微信公众号获取。
 
